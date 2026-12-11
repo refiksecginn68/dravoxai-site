@@ -128,42 +128,117 @@
       </a>
       <nav class="nav__center" aria-label="Ana Menü">
         <ul class="nav__links">
-          <li class="nav__dropdown-wrap">
-            <button class="nav__btn nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true">Hizmetler<svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-            <ul class="nav__dropdown" role="menu">
-              <li role="none"><a href="/#hizmet-sesli" class="nav__dropdown-item" role="menuitem">Sesli AI Asistanları</a></li>
-              <li role="none"><a href="/#hizmet-panel" class="nav__dropdown-item" role="menuitem">Çok Kanallı Panel</a></li>
-              <li role="none"><a href="/#hizmet-web" class="nav__dropdown-item" role="menuitem">Web Tasarımı</a></li>
-              <li role="none"><a href="/#hizmet-otomasyon" class="nav__dropdown-item" role="menuitem">Akıllı Otomasyon</a></li>
-              <li role="none"><a href="/#hizmet-crm" class="nav__dropdown-item" role="menuitem">CRM Altyapıları</a></li>
-            </ul>
+          <li class="nav__dropdown-wrap nav__dropdown-wrap--mega">
+            <button class="nav__btn nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+              Hizmetler
+              <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="nav__mega" role="menu">
+              <a href="/#hizmet-sesli" class="nav__mega-item" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 1 3 3v7a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg></span>
+                <span class="nav__mega-text"><strong>Sesli AI Asistanları</strong><small>Aramaları yapay zeka karşılar</small></span>
+              </a>
+              <a href="/#hizmet-panel" class="nav__mega-item" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+                <span class="nav__mega-text"><strong>Çok Kanallı Mesajlaşma Paneli</strong><small>WhatsApp, Instagram tek ekranda</small></span>
+              </a>
+              <a href="/#hizmet-web" class="nav__mega-item" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></span>
+                <span class="nav__mega-text"><strong>Web Tasarımı</strong><small>Hızlı ve müşteri kazandıran sitemler</small></span>
+              </a>
+              <a href="/#hizmet-otomasyon" class="nav__mega-item" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg></span>
+                <span class="nav__mega-text"><strong>Akıllı Otomasyon</strong><small>Tekrarlayan işleri otomatikleştirir</small></span>
+              </a>
+              <a href="/#hizmet-crm" class="nav__mega-item" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span>
+                <span class="nav__mega-text"><strong>CRM Altyapıları</strong><small>Tüm müşteri geçmişi tek yerde</small></span>
+              </a>
+            </div>
           </li>
-          <li class="nav__dropdown-wrap">
-            <button class="nav__btn nav__dropdown-toggle nav__btn--active" aria-expanded="false" aria-haspopup="true">Sektöre Özel<svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-            <ul class="nav__dropdown" role="menu">
-              <li role="none"><a href="/sektorler/oteller-icin-ai" class="nav__dropdown-item" role="menuitem">Oteller İçin AI</a></li>
-              <li role="none"><a href="/sektorler/restoranlar-icin-ai" class="nav__dropdown-item" role="menuitem">Restoranlar İçin AI</a></li>
-              <li role="none"><a href="/sektorler/eticaret-icin-ai" class="nav__dropdown-item" role="menuitem">E-Ticaret İçin AI</a></li>
-              <li role="none"><a href="/sektorler/yedek-parca-icin-ai" class="nav__dropdown-item" role="menuitem">Yedek Parça İçin AI</a></li>
-              <li role="none"><a href="/sektorler/dis-klinikleri-icin-ai" class="nav__dropdown-item" role="menuitem">Diş Klinikleri İçin AI</a></li>
-              <li role="none"><a href="/sektorler/guzellik-merkezleri-icin-ai" class="nav__dropdown-item" role="menuitem">Güzellik Merkezleri İçin AI</a></li>
-              <li role="none"><a href="/sektorler/avukatlar-icin-ai" class="nav__dropdown-item" role="menuitem">Avukatlar İçin AI</a></li>
-            </ul>
+          <li class="nav__dropdown-wrap nav__dropdown-wrap--mega">
+            <button class="nav__btn nav__dropdown-toggle nav__btn--active" aria-expanded="false" aria-haspopup="true">
+              Sektöre Özel
+              <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="nav__mega nav__mega--sectors" role="menu">
+              <a href="/sektorler/oteller-icin-ai" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21V9a2 2 0 0 1 2-2h4v14"/><path d="M14 21V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v16"/><path d="M8 7h.01"/><path d="M8 11h.01"/><path d="M8 15h.01"/><path d="M2 21h20"/></svg></span>
+                <span class="nav__mega-text"><strong>Oteller İçin AI</strong></span>
+              </a>
+              <a href="/sektorler/restoranlar-icin-ai" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2s2-.9 2-2V2"/><path d="M5 11v11"/><path d="M19 2a4 4 0 0 0-4 4v5h4"/><path d="M17 11v11"/></svg></span>
+                <span class="nav__mega-text"><strong>Restoranlar İçin AI</strong></span>
+              </a>
+              <a href="/sektorler/eticaret-icin-ai" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+                <span class="nav__mega-text"><strong>E-Ticaret İçin AI</strong></span>
+              </a>
+              <a href="/sektorler/yedek-parca-icin-ai" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+                <span class="nav__mega-text"><strong>Yedek Parça İçin AI</strong></span>
+              </a>
+              <a href="/sektorler/dis-klinikleri-icin-ai" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C9 2 7 4 7 7c0 2.5.8 4 1.2 6.5.3 2 .6 5 1.8 5s1.3-2.7 1.6-4.5c.1-.6.6-.6.8 0 .3 1.8.5 4.5 1.6 4.5s1.5-3 1.8-5C16.2 11 17 9.5 17 7c0-3-2-5-5-5z"/></svg></span>
+                <span class="nav__mega-text"><strong>Diş Klinikleri İçin AI</strong></span>
+              </a>
+              <a href="/sektorler/guzellik-merkezleri-icin-ai" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></span>
+                <span class="nav__mega-text"><strong>Güzellik Merkezleri İçin AI</strong></span>
+              </a>
+              <a href="/sektorler/avukatlar-icin-ai" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M7 21h10"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/><path d="m5 7 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m19 7-3 8c.87.65 1.92 1 3 1s2.13-.35 3-1z"/></svg></span>
+                <span class="nav__mega-text"><strong>Avukatlar İçin AI</strong></span>
+              </a>
+            </div>
           </li>
-          <li class="nav__dropdown-wrap">
-            <button class="nav__btn nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true">Kurumsal<svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-            <ul class="nav__dropdown" role="menu">
-              <li role="none"><a href="/hakkimizda" class="nav__dropdown-item" role="menuitem">Hakkımızda</a></li>
-              <li role="none"><a href="/blog" class="nav__dropdown-item" role="menuitem">Blog</a></li>
-              <li role="none"><a href="/#iletisim" class="nav__dropdown-item" role="menuitem">İletişim</a></li>
-            </ul>
+          <li class="nav__dropdown-wrap nav__dropdown-wrap--mega">
+            <button class="nav__btn nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+              Kurumsal
+              <svg class="nav__chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="nav__mega nav__mega--corporate" role="menu">
+              <a href="/hakkimizda" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span>
+                <span class="nav__mega-text"><strong>Hakkımızda</strong></span>
+              </a>
+              <a href="/blog" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+                <span class="nav__mega-text"><strong>Blog</strong></span>
+              </a>
+              <a href="/#iletisim" class="nav__mega-item nav__mega-item--compact" role="menuitem">
+                <span class="nav__mega-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+                <span class="nav__mega-text"><strong>İletişim</strong></span>
+              </a>
+            </div>
           </li>
         </ul>
       </nav>
       <div class="nav__spacer" aria-hidden="true"></div>
+      <button class="nav__hamburger" id="hamburgerBtn" aria-label="Menüyü Aç" aria-expanded="false" aria-controls="mobileNav">
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
     </div>
-    <div class="nav__divider" aria-hidden="true"></div>
   </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <ul class="mobile-nav__list">
+      <li><a href="/" class="mobile-nav__link">Ana Sayfa</a></li>
+      <li><a href="/#hizmetler" class="mobile-nav__link">Hizmetler</a></li>
+      <li><a href="/hakkimizda" class="mobile-nav__link">Hakkımızda</a></li>
+      <li><a href="/iletisim" class="mobile-nav__link">İletişim</a></li>
+      <li><a href="https://wa.me/905301139021" class="mobile-nav__wp" target="_blank" rel="noopener noreferrer">WhatsApp ile Ulaş</a></li>
+    </ul>
+  </div>
 
   <main>
 
@@ -455,6 +530,7 @@
           </div>
         </div>
       </div>
+  <script type="module" src="/src/nav.js"></script>
 </main>
 
   <script>
@@ -496,19 +572,6 @@
     });
   });
 
-  document.querySelectorAll('.nav__dropdown-toggle').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const wrap = btn.closest('.nav__dropdown-wrap');
-      const isOpen = wrap.classList.contains('is-open');
-      document.querySelectorAll('.nav__dropdown-wrap.is-open').forEach(w => { w.classList.remove('is-open'); w.querySelector('.nav__dropdown-toggle').setAttribute('aria-expanded','false'); });
-      if (!isOpen) { wrap.classList.add('is-open'); btn.setAttribute('aria-expanded','true'); }
-    });
-  });
-  document.addEventListener('click', e => {
-    if (!e.target.closest('.nav__dropdown-wrap')) {
-      document.querySelectorAll('.nav__dropdown-wrap.is-open').forEach(w => { w.classList.remove('is-open'); w.querySelector('.nav__dropdown-toggle').setAttribute('aria-expanded','false'); });
-    }
-  });
 })();
   </script>
 </body>

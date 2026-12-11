@@ -29,7 +29,7 @@ export default defineConfig({
         iletisim:          'iletisim/index.html',
         hakkimizda:        'hakkimizda/index.html',
       },
-      output: { manualChunks: { three: ['three'], gsap: ['gsap'] } }
+      output: { manualChunks: { gsap: ['gsap'] } }
     }
   },
   server: { host: true, port: 5173 }

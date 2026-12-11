@@ -438,12 +438,6 @@
   color: var(--fg);
 }
 
-/* ─── Nav active ─────────────────────────────────────────────── */
-.nav__btn--active {
-  color: var(--fg);
-  background: rgba(255,255,255,0.06);
-}
-
 /* ─── Responsive ─────────────────────────────────────────────── */
 @media (max-width: 767px) {
   .blog-grid { grid-template-columns: 1fr; }
