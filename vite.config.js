@@ -26,6 +26,7 @@ export default defineConfig({
                 blogSantrallerdeSesliYapayZekaCagriMerkeziMaliyetDusurme: 'blog/santrallerde-sesli-yapay-zeka-cagri-merkezi-maliyet-dusurme/index.html',
                 blogEticaretWhatsappAiSepetTerkOtomasyonu: 'blog/eticaret-whatsapp-ai-sepet-terk-otomasyonu/index.html',
                 blogHukukBurolariIcinYapayZekaUyapEutsEntegrasyonu: 'blog/hukuk-burolari-icin-yapay-zeka-uyap-euts-entegrasyonu/index.html',
+                blogDisKlinikleriVeSaglikMerkezlerindeOtonomRandevuYonetimi: 'blog/dis-klinikleri-ve-saglik-merkezlerinde-otonom-randevu-yonetimi/index.html',
         blogPms:           'blog/otel-pms-entegrasyonlu-chatbot-rezervasyon/index.html',
         projeler:          'projeler/index.html',
         iletisim:          'iletisim/index.html',
